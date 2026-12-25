@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a1cd8"/>
+      <stop offset=".5" stop-color="#b3207a"/>
+      <stop offset="1" stop-color="#ff7a1a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="24" fill="url(#g)"/>
+  <circle cx="1020" cy="60" r="180" fill="url(#glow)">
+    <animate attributeName="cx" values="1020;900;1020" dur="14s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="160" cy="250" r="160" fill="url(#glow)">
+    <animate attributeName="cy" values="250;190;250" dur="11s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="60" y="56" width="760" height="168" rx="28" fill="url(#glass)" stroke="#fff" stroke-opacity=".45"/>
+  <text x="96" y="132" fill="#fff" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1">froz3nharbor</text>
+  <text x="98" y="180" fill="#fff" fill-opacity=".9" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24">AI automation · LLM agents · Rust experiments</text>
+  <g font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="18" fill="#fff" fill-opacity=".85">
+    <text x="880" y="150">$ claude -p "разбери очередь"</text>
+    <text x="880" y="180" fill-opacity=".6">✓ 12 черновиков · 1 человеку<tspan><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>▍</tspan></text>
+  </g>
+</svg>
