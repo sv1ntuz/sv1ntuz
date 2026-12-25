@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://sv1ntuz.github.io"><img src="https://img.shields.io/badge/Website-sv1ntuz.github.io-b3207a?style=for-the-badge&logo=githubpages&logoColor=white"></a>
   <img src="https://img.shields.io/badge/Open_to-remote_work-34C759?style=for-the-badge">
   <a href="https://cert.efset.org/bWBvWC"><img src="https://img.shields.io/badge/English-B2_(EF_SET_56)-1f6feb?style=for-the-badge"></a>
   <img src="https://img.shields.io/badge/Russian-native-555?style=for-the-badge">
@@ -22,6 +23,18 @@
 - **Looking for:** remote roles in AI automation / LLM ops, or technical support (L1–L2) with room to grow
   into DevOps or security. Flexible hours preferred (I finish college in 2027).
 
+### How my support automation works
+
+```mermaid
+flowchart LR
+  T[Ticket] --> L[LLM: draft reply<br/>+ proposed action]
+  L --> G{Guardrails<br/>plain code}
+  G -->|allowed| X[Send reply / run one action]
+  G -->|risky| H[Hand to a human]
+  G -->|broken rule| R[Reject + log reason]
+```
+<sub>Whose ticket it is, money caps, price list, no double actions, prompt-injection checks. The model never has the last word.</sub>
+
 ### Projects
 
 <table>
@@ -31,6 +44,7 @@
 **🛡️ [support-agent-guardrails](https://github.com/sv1ntuz/support-agent-guardrails)**<br>
 Runnable version of my support automation: the LLM writes the reply and proposes an action, plain code decides
 whether it happens. Prompt-injection, idempotency, money limits, unit tests. No keys needed for the demo.<br>
+<a href="https://github.com/sv1ntuz/support-agent-guardrails/actions"><img src="https://github.com/sv1ntuz/support-agent-guardrails/actions/workflows/test.yml/badge.svg"></a><br>
 <sub>Python · Claude API (structured output) · stdlib only</sub>
 
 </td>
@@ -78,7 +92,7 @@ a browser extension for daily practice tracking.
 </p>
 
 ### Contact
-Open an [issue](https://github.com/sv1ntuz/sv1ntuz/issues) or use the contacts from my application.
+**Website:** [sv1ntuz.github.io](https://sv1ntuz.github.io) · open an [issue](https://github.com/sv1ntuz/sv1ntuz/issues/new) or use the contacts from my application.
 
 <details><summary>По-русски</summary>
 
@@ -86,5 +100,5 @@ Open an [issue](https://github.com/sv1ntuz/sv1ntuz/issues) or use the contacts f
 тикетов: пишет черновики, проверяет факты только чтением и выполняет не больше одного действия на тикет с жёсткими
 ограничителями (чей тикет, лимиты по деньгам, защита от повторов). Через него прошло больше 1000 тикетов.
 Ищу удалённую работу в ИИ-автоматизации / LLM ops или в техподдержке (L1–L2) с ростом в DevOps / безопасность,
-лучше с гибким графиком. Английский B2 (EF SET 56).
+лучше с гибким графиком. Английский B2 (EF SET 56). Сайт: [sv1ntuz.github.io](https://sv1ntuz.github.io).
 </details>
