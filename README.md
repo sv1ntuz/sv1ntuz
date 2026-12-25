@@ -2,7 +2,7 @@
 
 <p align="center">
   Tech support engineer (L1 / L1.5): VPN, blocks, diagnostics. I use Claude every day and I'm always glad to learn.<br>
-  <sub>VPS/VPN hosting company · information security student · Russia → Georgia (summer 2027) · remote</sub>
+  <sub>VPS/VPN hosting company · information security student · Georgia · remote</sub>
 </p>
 
 <p align="center">
@@ -100,5 +100,5 @@ a browser extension for daily practice tracking.
 С нуля сделал клиентскую базу знаний wiki.amnezia.host и Telegram-бота для обращений, участвовал в разборе атаки на биллинг.
 Открыто работаю с Claude и проверяю результат сам. Linux и сети — начальный уровень, всегда рад учиться новому.
 Ищу удалённую техподдержку с инфраструктурными задачами и наставником; цель — junior DevOps / Linux-админ или SOC.
-Летом 2027 переезжаю в Грузию. Английский B2 (EF SET 56). Сайт: [sv1ntuz.github.io](https://sv1ntuz.github.io).
+Живу в Грузии, работаю удалённо. Английский B2 (EF SET 56). Сайт: [sv1ntuz.github.io](https://sv1ntuz.github.io).
 </details>
