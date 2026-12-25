@@ -22,10 +22,10 @@
     <animate attributeName="cy" values="250;190;250" dur="11s" repeatCount="indefinite"/>
   </circle>
   <rect x="60" y="56" width="760" height="168" rx="28" fill="url(#glass)" stroke="#fff" stroke-opacity=".45"/>
-  <text x="96" y="132" fill="#fff" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1">sv1ntuz</text>
-  <text x="98" y="180" fill="#fff" fill-opacity=".9" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24">AI automation · LLM agents · Rust experiments</text>
+  <text x="96" y="132" fill="#fff" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1">Nikolai Aminov</text>
+  <text x="98" y="180" fill="#fff" fill-opacity=".9" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24">Support engineer → AI automation · LLM agents with guardrails</text>
   <g font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="18" fill="#fff" fill-opacity=".85">
-    <text x="880" y="150">$ claude -p "разбери очередь"</text>
-    <text x="880" y="180" fill-opacity=".6">✓ 12 черновиков · 1 человеку<tspan><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>▍</tspan></text>
+    <text x="880" y="150">$ python -m sag</text>
+    <text x="880" y="180" fill-opacity=".6">✓ sent 3 · human 1 · rejected 2<tspan><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>▍</tspan></text>
   </g>
 </svg>

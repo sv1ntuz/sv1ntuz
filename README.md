@@ -1,39 +1,44 @@
-<p align="center"><img src="assets/banner.svg" alt="sv1ntuz — AI automation, LLM agents, Rust" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Nikolai Aminov — support engineer, AI automation" width="100%"></p>
 
 <p align="center">
-  Делаю так, чтобы рутину делал ИИ, а людям оставались только сложные случаи.<br>
-  <sub>Поддержка VPN-хостинга → ИИ-автоматизация · студент 4 курса по информационной безопасности</sub>
+  I automate support routine with LLM agents and keep people for the cases that need them.<br>
+  <sub>Support engineer at a VPS/VPN hosting company · information security student · Tbilisi, Georgia · remote</sub>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Claude_Code-agentic_workflows-D97757?style=for-the-badge&logo=anthropic&logoColor=white">
-  <img src="https://img.shields.io/badge/MCP-tools_for_LLM-1f1f1f?style=for-the-badge">
   <img src="https://img.shields.io/badge/Open_to-remote_work-34C759?style=for-the-badge">
+  <a href="https://cert.efset.org/bWBvWC"><img src="https://img.shields.io/badge/English-B2_(EF_SET_56)-1f6feb?style=for-the-badge"></a>
+  <img src="https://img.shields.io/badge/Russian-native-555?style=for-the-badge">
 </p>
 
----
+### About
+- **Now:** support engineer at a hosting company. Tickets and billing (WHMCS), read-only diagnostics in OpenStack,
+  VPN protocols (WireGuard / AmneziaWG / XRay), checking whether an IP is blocked, escalations to sysadmins.
+- **What I built there:** an LLM-agent workflow that works the ticket queue. It drafts replies, checks facts read-only,
+  and runs at most one action per ticket behind hard limits: ownership checks, money caps, no double actions,
+  no answering over a colleague. 1000+ tickets went through it.
+- **How I work:** I pair with AI. I write the task, the rules and the limits, test on real data, and build the code
+  together with Claude Code. I'm honest about my level: strong in support and automation, still growing as a Linux admin.
+- **Looking for:** remote roles in AI automation / LLM ops, or technical support (L1–L2) with room to grow
+  into DevOps or security. Flexible hours preferred (I finish college in 2027).
 
-### 🧭 Обо мне
-- **Сейчас:** инженер поддержки в VPN-хостинге. Тикеты, биллинг WHMCS, OpenStack, диагностика блокировок, WireGuard / XRay.
-- **Что строю:** LLM-агентов, которые сами разбирают очередь, проверяют факты и отвечают клиентам. У каждого действия есть ограничители: лимиты, проверки владельца, защита от повторов.
-- **Как работаю:** в паре с ИИ. Я ставлю задачу, задаю правила и границы, проверяю результат на реальных данных, код пишется вместе с Claude Code.
-- **Интересно:** ИИ-агенты, безопасность LLM, автоматизация, SOC.
-
-### 🚀 Проекты
+### Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🤖 [AI Support Autopilot](https://github.com/sv1ntuz/ai-support-autopilot)**<br>
-Telegram-пульт смены поддержки с LLM-агентом. Схема: очередь → агент с read-only MCP → черновики → валидатор → ответ и действие с лимитами. Работает в реальной поддержке.<br>
-<sub>Claude Code · MCP · Telegram · WHMCS API · systemd</sub>
+**🛡️ [support-agent-guardrails](https://github.com/sv1ntuz/support-agent-guardrails)**<br>
+Runnable version of my support automation: the LLM writes the reply and proposes an action, plain code decides
+whether it happens. Prompt-injection, idempotency, money limits, unit tests. No keys needed for the demo.<br>
+<sub>Python · Claude API (structured output) · stdlib only</sub>
 
 </td>
 <td width="50%" valign="top">
 
 **● [Dot](https://github.com/sv1ntuz/dot)**<br>
-Своя ОС на Rust для Nothing Phone (3a): ядро, процессы, графический сервер со «стеклом», анимации на 120 Гц, свои приложения. Грузится в оперативную память, телефон не прошивается.<br>
+My own OS in Rust for the Nothing Phone (3a): kernel, processes, a compositor with a glass UI, 120 Hz animations,
+built-in apps. Boots from RAM, nothing is flashed.<br>
 <sub>Rust no_std · AArch64 · bare metal</sub>
 
 </td>
@@ -41,49 +46,45 @@ Telegram-пульт смены поддержки с LLM-агентом. Схе�
 <tr>
 <td width="50%" valign="top">
 
-**🚆 [Ярославка](https://github.com/sv1ntuz/yar-train-sim)**<br>
-2D-симулятор электрички: физика, автоведение, бортовой информатор и анимированные экраны.<br>
+**🚆 [yar-train-sim](https://github.com/sv1ntuz/yar-train-sim)**<br>
+2D commuter-train simulator: physics, autopilot, onboard passenger-information screens.<br>
 <sub>Rust · macroquad</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**🛫 [Трамплин](https://github.com/sv1ntuz/tramplin)**<br>
-Статический сайт с реальными путями переезда (учёба, стипендии, волонтёрство) для молодых людей без денег и поддержки. Подбор работает прямо в браузере, данные посетителей не собираются.<br>
-<sub>JavaScript · без сборки · GitHub Pages</sub>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-**🧪 В работе**<br>
-Политический симулятор на 3D-глобусе (Rust + wgpu), черновик VPN-протокола, устойчивого к блокировкам, браузерное расширение для ежедневных практик.<br>
-<sub>пока приватно</sub>
+**🧪 In progress (private for now)**<br>
+Political simulator on a 3D globe (Rust + wgpu), a draft of a censorship-resistant VPN protocol,
+a browser extension for daily practice tracking.
 
 </td>
 </tr>
 </table>
 
-### 🛠 Инструменты
+### Tools
 <p>
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white">
-  <img src="https://img.shields.io/badge/Prompt_engineering-6E40C9?style=flat-square">
-  <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white">
+  <img src="https://img.shields.io/badge/MCP-1f1f1f?style=flat-square">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
   <img src="https://img.shields.io/badge/systemd-30D475?style=flat-square">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img src="https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white">
-  <img src="https://img.shields.io/badge/XRay-444?style=flat-square">
   <img src="https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white">
+  <img src="https://img.shields.io/badge/WHMCS-0B5CAD?style=flat-square">
+  <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
 </p>
 
-### 📫 Связь
-Ищу удалённую работу в **ИИ-автоматизации, внедрении ИИ или LLM ops**. Написать можно через [Issues](https://github.com/sv1ntuz/sv1ntuz/issues) или по контактам из отклика.
+### Contact
+Open an [issue](https://github.com/sv1ntuz/sv1ntuz/issues) or use the contacts from my application.
 
-<details><summary>English</summary>
+<details><summary>По-русски</summary>
 
-Support engineer turned AI-automation builder. I design LLM-agent workflows (Claude Code + MCP) that work a real support queue with guardrails, and build Rust side projects with AI: a bare-metal phone OS, a train simulator and a relocation-routes site. Open to remote roles in AI automation / AI integration / LLM ops.
+Инженер поддержки в VPS/VPN-хостинге, живу в Тбилиси, работаю удалённо. Сделал LLM-агента, который разбирает очередь
+тикетов: пишет черновики, проверяет факты только чтением и выполняет не больше одного действия на тикет с жёсткими
+ограничителями (чей тикет, лимиты по деньгам, защита от повторов). Через него прошло больше 1000 тикетов.
+Ищу удалённую работу в ИИ-автоматизации / LLM ops или в техподдержке (L1–L2) с ростом в DevOps / безопасность,
+лучше с гибким графиком. Английский B2 (EF SET 56).
 </details>
