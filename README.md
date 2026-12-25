@@ -1,8 +1,8 @@
-<p align="center"><img src="assets/banner.svg" alt="Nikolai Aminov — support engineer, AI automation" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Nikolai Aminov — tech support engineer" width="100%"></p>
 
 <p align="center">
-  I automate support routine with LLM agents and keep people for the cases that need them.<br>
-  <sub>Support engineer at a VPS/VPN hosting company · information security student · Tbilisi, Georgia · remote</sub>
+  Tech support engineer (L1 / L1.5): VPN, blocks, diagnostics. I use Claude every day and I'm always glad to learn.<br>
+  <sub>VPS/VPN hosting company · information security student · Russia → Georgia (summer 2027) · remote</sub>
 </p>
 
 <p align="center">
@@ -13,17 +13,19 @@
 </p>
 
 ### About
-- **Now:** support engineer at a hosting company. Tickets and billing (WHMCS), read-only diagnostics in OpenStack,
-  VPN protocols (WireGuard / AmneziaWG / XRay), checking whether an IP is blocked, escalations to sysadmins.
-- **What I built there:** an LLM-agent workflow that works the ticket queue. It drafts replies, checks facts read-only,
-  and runs at most one action per ticket behind hard limits: ownership checks, money caps, no double actions,
-  no answering over a colleague. 1000+ tickets went through it.
-- **How I work:** I pair with AI. I write the task, the rules and the limits, test on real data, and build the code
-  together with Claude Code. I'm honest about my level: strong in support and automation, still growing as a Linux admin.
-- **Looking for:** remote roles in AI automation / LLM ops, or technical support (L1–L2) with room to grow
-  into DevOps or security. Flexible hours preferred (I finish college in 2027).
+- **Now:** tech support at a VPS/VPN hosting company since April 2026; complex tickets (L1.5) since November.
+  Connection problems with AmneziaWG, WireGuard, XRay (VLESS/Reality) and OpenVPN: DPI blocks, slow speed,
+  unreachable servers. I collect diagnostics (ping, traceroute, mtr, dig, configs, logs) and hand sysadmins a
+  localized problem. WHMCS by procedure, basic VM operations in OpenStack CLI.
+- **My initiatives:** built the customer knowledge base wiki.amnezia.host from scratch; made a Telegram bot for
+  customer requests (Python, aiogram 3, WHMCS); took part in investigating an attack on our web billing.
+- **How I work:** openly with AI. Claude helps me read logs and configs, draft guides and write code;
+  I understand each step and check the result myself.
+- **My level, honestly:** strong in VPN and blocks; Linux and networking at a beginner level, growing.
+- **Looking for:** remote tech support where I can take on infrastructure tasks, with a mentor and a clear plan.
+  Goal for 6–12 months: junior DevOps / Linux admin or SOC analyst. Flexible hours (college until 2027).
 
-### How my support automation works
+### Demo: how an LLM can draft support replies safely
 
 ```mermaid
 flowchart LR
@@ -42,7 +44,7 @@ flowchart LR
 <td width="50%" valign="top">
 
 **🛡️ [support-agent-guardrails](https://github.com/sv1ntuz/support-agent-guardrails)**<br>
-Runnable version of my support automation: the LLM writes the reply and proposes an action, plain code decides
+Demo I built with Claude Code: the LLM writes the reply and proposes an action, plain code decides
 whether it happens. Prompt-injection, idempotency, money limits, unit tests. No keys needed for the demo.<br>
 <a href="https://github.com/sv1ntuz/support-agent-guardrails/actions"><img src="https://github.com/sv1ntuz/support-agent-guardrails/actions/workflows/test.yml/badge.svg"></a><br>
 <sub>Python · Claude API (structured output) · stdlib only</sub>
@@ -51,7 +53,7 @@ whether it happens. Prompt-injection, idempotency, money limits, unit tests. No 
 <td width="50%" valign="top">
 
 **● [Dot](https://github.com/sv1ntuz/dot)**<br>
-My own OS in Rust for the Nothing Phone (3a): kernel, processes, a compositor with a glass UI, 120 Hz animations,
+Hobby OS in Rust for the Nothing Phone (3a), written together with Claude: kernel, processes, a compositor with a glass UI, 120 Hz animations,
 built-in apps. Boots from RAM, nothing is flashed.<br>
 <sub>Rust no_std · AArch64 · bare metal</sub>
 
@@ -78,12 +80,9 @@ a browser extension for daily practice tracking.
 ### Tools
 <p>
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white">
-  <img src="https://img.shields.io/badge/MCP-1f1f1f?style=flat-square">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-  <img src="https://img.shields.io/badge/systemd-30D475?style=flat-square">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img src="https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white">
   <img src="https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white">
   <img src="https://img.shields.io/badge/WHMCS-0B5CAD?style=flat-square">
@@ -96,9 +95,10 @@ a browser extension for daily practice tracking.
 
 <details><summary>По-русски</summary>
 
-Инженер поддержки в VPS/VPN-хостинге, живу в Тбилиси, работаю удалённо. Сделал LLM-агента, который разбирает очередь
-тикетов: пишет черновики, проверяет факты только чтением и выполняет не больше одного действия на тикет с жёсткими
-ограничителями (чей тикет, лимиты по деньгам, защита от повторов). Через него прошло больше 1000 тикетов.
-Ищу удалённую работу в ИИ-автоматизации / LLM ops или в техподдержке (L1–L2) с ростом в DevOps / безопасность,
-лучше с гибким графиком. Английский B2 (EF SET 56). Сайт: [sv1ntuz.github.io](https://sv1ntuz.github.io).
+Инженер техподдержки в VPS/VPN-хостинге: с апреля 2026, с ноября веду сложные обращения (L1.5). Хорошо разбираюсь
+в VPN-протоколах и блокировках, собираю диагностику для сисадминов, работаю в WHMCS и OpenStack CLI (базово).
+С нуля сделал клиентскую базу знаний wiki.amnezia.host и Telegram-бота для обращений, участвовал в разборе атаки на биллинг.
+Открыто работаю с Claude и проверяю результат сам. Linux и сети — начальный уровень, всегда рад учиться новому.
+Ищу удалённую техподдержку с инфраструктурными задачами и наставником; цель — junior DevOps / Linux-админ или SOC.
+Летом 2027 переезжаю в Грузию. Английский B2 (EF SET 56). Сайт: [sv1ntuz.github.io](https://sv1ntuz.github.io).
 </details>
