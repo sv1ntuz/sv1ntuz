@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="froz3nharbor — AI automation, LLM agents, Rust" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="sv1ntuz — AI automation, LLM agents, Rust" width="100%"></p>
 
 <p align="center">
   Делаю так, чтобы рутину делал ИИ, а людям оставались только сложные случаи.<br>
@@ -25,14 +25,14 @@
 <tr>
 <td width="50%" valign="top">
 
-**🤖 [AI Support Autopilot](https://github.com/froz3nharbor/ai-support-autopilot)**<br>
+**🤖 [AI Support Autopilot](https://github.com/sv1ntuz/ai-support-autopilot)**<br>
 Telegram-пульт смены поддержки с LLM-агентом. Схема: очередь → агент с read-only MCP → черновики → валидатор → ответ и действие с лимитами. Работает в реальной поддержке.<br>
 <sub>Claude Code · MCP · Telegram · WHMCS API · systemd</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**● [Dot](https://github.com/froz3nharbor/dot)**<br>
+**● [Dot](https://github.com/sv1ntuz/dot)**<br>
 Своя ОС на Rust для Nothing Phone (3a): ядро, процессы, графический сервер со «стеклом», анимации на 120 Гц, свои приложения. Грузится в оперативную память, телефон не прошивается.<br>
 <sub>Rust no_std · AArch64 · bare metal</sub>
 
@@ -41,12 +41,21 @@ Telegram-пульт смены поддержки с LLM-агентом. Схе�
 <tr>
 <td width="50%" valign="top">
 
-**🚆 [Ярославка](https://github.com/froz3nharbor/yar-train-sim)**<br>
+**🚆 [Ярославка](https://github.com/sv1ntuz/yar-train-sim)**<br>
 2D-симулятор электрички: физика, автоведение, бортовой информатор и анимированные экраны.<br>
 <sub>Rust · macroquad</sub>
 
 </td>
 <td width="50%" valign="top">
+
+**🛫 [Трамплин](https://github.com/sv1ntuz/tramplin)**<br>
+Статический сайт с реальными путями переезда (учёба, стипендии, волонтёрство) для молодых людей без денег и поддержки. Подбор работает прямо в браузере, данные посетителей не собираются.<br>
+<sub>JavaScript · без сборки · GitHub Pages</sub>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 **🧪 В работе**<br>
 Политический симулятор на 3D-глобусе (Rust + wgpu), черновик VPN-протокола, устойчивого к блокировкам, браузерное расширение для ежедневных практик.<br>
@@ -72,9 +81,9 @@ Telegram-пульт смены поддержки с LLM-агентом. Схе�
 </p>
 
 ### 📫 Связь
-Ищу удалённую работу в **ИИ-автоматизации, внедрении ИИ или LLM ops**. Написать можно через [Issues](https://github.com/froz3nharbor/froz3nharbor/issues) или по контактам из отклика.
+Ищу удалённую работу в **ИИ-автоматизации, внедрении ИИ или LLM ops**. Написать можно через [Issues](https://github.com/sv1ntuz/sv1ntuz/issues) или по контактам из отклика.
 
 <details><summary>English</summary>
 
-Support engineer turned AI-automation builder. I design LLM-agent workflows (Claude Code + MCP) that work a real support queue with guardrails, and build Rust side projects with AI: a bare-metal phone OS and a train simulator. Open to remote roles in AI automation / AI integration / LLM ops.
+Support engineer turned AI-automation builder. I design LLM-agent workflows (Claude Code + MCP) that work a real support queue with guardrails, and build Rust side projects with AI: a bare-metal phone OS, a train simulator and a relocation-routes site. Open to remote roles in AI automation / AI integration / LLM ops.
 </details>
